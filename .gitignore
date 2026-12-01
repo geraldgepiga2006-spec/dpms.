@@ -1,0 +1,36 @@
+
+# Environment and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Database backups
+backups/
+*.sql
+*.sql.gz
+
+# Docker files
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Local certificates
+*.crt
+*.key
+
+# Editor files
+.vscode/
+.idea/
